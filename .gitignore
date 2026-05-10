@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+dist/
+
+# Environment files - NEVER commit these
+.env
+.env.local
+.env.production
+*.env
+
+# Build logs
+build.log
+
+# GCP credentials (never commit)
+*.json.key
+service-account*.json

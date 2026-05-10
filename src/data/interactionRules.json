@@ -1,0 +1,194 @@
+{
+  "interactionPairs": [
+    {
+      "drug1": "warfarin",
+      "drug2": "aspirin",
+      "severity": "major",
+      "mechanism": "Additive anticoagulant and antiplatelet effects",
+      "effect": "Significantly increased risk of bleeding, including GI hemorrhage and intracranial bleeding",
+      "management": "Avoid combination if possible. If necessary, monitor INR closely and use lowest effective aspirin dose (≤100mg/day). Educate patient on bleeding signs.",
+      "evidence": "Clinical trial data; well-established interaction"
+    },
+    {
+      "drug1": "warfarin",
+      "drug2": "ibuprofen",
+      "severity": "major",
+      "mechanism": "NSAIDs inhibit platelet aggregation and may displace warfarin from protein binding",
+      "effect": "Elevated INR, increased bleeding risk",
+      "management": "Avoid NSAIDs; use acetaminophen for analgesia. Monitor INR if NSAID use unavoidable.",
+      "evidence": "Pharmacokinetic and pharmacodynamic studies"
+    },
+    {
+      "drug1": "warfarin",
+      "drug2": "ciprofloxacin",
+      "severity": "major",
+      "mechanism": "Fluoroquinolones inhibit CYP1A2 and CYP3A4, reducing warfarin metabolism; also alter gut flora affecting vitamin K synthesis",
+      "effect": "Significantly elevated INR and major bleeding risk",
+      "management": "Monitor INR closely within 3–5 days of starting ciprofloxacin. Reduce warfarin dose proactively.",
+      "evidence": "Multiple case reports and pharmacokinetic studies"
+    },
+    {
+      "drug1": "metformin",
+      "drug2": "contrast dye",
+      "severity": "major",
+      "mechanism": "Iodinated contrast can impair renal function, leading to metformin accumulation",
+      "effect": "Risk of lactic acidosis",
+      "management": "Hold metformin before and 48 hours after iodinated contrast administration. Reassess renal function before resuming.",
+      "evidence": "FDA guidance, ACR guidelines"
+    },
+    {
+      "drug1": "lisinopril",
+      "drug2": "potassium",
+      "severity": "moderate",
+      "mechanism": "ACE inhibitors reduce aldosterone-mediated potassium excretion",
+      "effect": "Hyperkalemia, potentially causing cardiac arrhythmias",
+      "management": "Monitor serum potassium levels regularly. Avoid excessive potassium supplementation.",
+      "evidence": "Multiple controlled studies"
+    },
+    {
+      "drug1": "simvastatin",
+      "drug2": "amiodarone",
+      "severity": "major",
+      "mechanism": "Amiodarone inhibits CYP3A4, increasing simvastatin plasma concentrations",
+      "effect": "Increased risk of myopathy and rhabdomyolysis",
+      "management": "Limit simvastatin dose to 20mg/day when used with amiodarone. Consider alternative statin (rosuvastatin, pravastatin).",
+      "evidence": "FDA Drug Safety Communication 2011"
+    },
+    {
+      "drug1": "clopidogrel",
+      "drug2": "omeprazole",
+      "severity": "moderate",
+      "mechanism": "Omeprazole inhibits CYP2C19, reducing clopidogrel activation",
+      "effect": "Reduced antiplatelet efficacy, potentially increasing cardiovascular event risk",
+      "management": "Use pantoprazole or famotidine as alternatives if GI protection needed.",
+      "evidence": "FDA safety communication; clinical studies"
+    },
+    {
+      "drug1": "methotrexate",
+      "drug2": "nsaids",
+      "severity": "major",
+      "mechanism": "NSAIDs reduce renal clearance of methotrexate",
+      "effect": "Methotrexate toxicity (myelosuppression, hepatotoxicity, nephrotoxicity)",
+      "management": "Avoid NSAIDs with methotrexate. Monitor CBC and renal function. If necessary, use with extreme caution.",
+      "evidence": "Case reports and pharmacokinetic studies"
+    },
+    {
+      "drug1": "ssri",
+      "drug2": "tramadol",
+      "severity": "major",
+      "mechanism": "Additive serotonergic effects via serotonin reuptake inhibition",
+      "effect": "Serotonin syndrome: hyperthermia, agitation, neuromuscular abnormalities",
+      "management": "Avoid combination. If pain management required, use non-serotonergic alternatives.",
+      "evidence": "Pharmacological data; case reports of serotonin syndrome"
+    },
+    {
+      "drug1": "ssri",
+      "drug2": "maoi",
+      "severity": "major",
+      "mechanism": "Combined serotonergic activity causes severe serotonin excess",
+      "effect": "Life-threatening serotonin syndrome: hyperthermia, seizures, cardiovascular instability",
+      "management": "Absolutely contraindicated. Allow 14-day washout after stopping MAOI before starting SSRI; 5-week washout after fluoxetine.",
+      "evidence": "FDA black box warning; pharmacological data"
+    },
+    {
+      "drug1": "digoxin",
+      "drug2": "amiodarone",
+      "severity": "major",
+      "mechanism": "Amiodarone inhibits P-glycoprotein and reduces renal/non-renal digoxin clearance",
+      "effect": "Digoxin toxicity: bradycardia, heart block, GI symptoms, visual disturbances",
+      "management": "Reduce digoxin dose by 50% when amiodarone started. Monitor digoxin levels and check ECG.",
+      "evidence": "Pharmacokinetic studies; clinical observations"
+    },
+    {
+      "drug1": "lithium",
+      "drug2": "nsaids",
+      "severity": "major",
+      "mechanism": "NSAIDs reduce renal prostaglandin synthesis, decreasing lithium clearance",
+      "effect": "Lithium toxicity: tremor, confusion, renal impairment, cardiac arrhythmias",
+      "management": "Avoid NSAIDs; use acetaminophen. If NSAID necessary, reduce lithium dose and monitor levels closely.",
+      "evidence": "Multiple case reports and controlled studies"
+    },
+    {
+      "drug1": "fluconazole",
+      "drug2": "warfarin",
+      "severity": "major",
+      "mechanism": "Fluconazole inhibits CYP2C9, reducing warfarin metabolism",
+      "effect": "Significantly elevated INR, major bleeding risk",
+      "management": "Avoid if possible. If used together, reduce warfarin dose and monitor INR daily during fluconazole course.",
+      "evidence": "Pharmacokinetic studies; established clinical interaction"
+    },
+    {
+      "drug1": "ace inhibitor",
+      "drug2": "arb",
+      "severity": "major",
+      "mechanism": "Dual RAAS blockade results in additive hypotension and hyperkalemia risk",
+      "effect": "Acute kidney injury, severe hypotension, hyperkalemia",
+      "management": "Avoid dual RAAS blockade per ACC/AHA guidelines (Class III – Harm).",
+      "evidence": "ONTARGET trial; AHA/ACC guidelines"
+    },
+    {
+      "drug1": "sildenafil",
+      "drug2": "nitrate",
+      "severity": "major",
+      "mechanism": "Both drugs cause vasodilation; additive NO-mediated cGMP accumulation",
+      "effect": "Severe hypotension, potentially fatal cardiovascular collapse",
+      "management": "Absolutely contraindicated. Do not use together under any circumstance.",
+      "evidence": "FDA black box warning; clinical trial data"
+    },
+    {
+      "drug1": "metformin",
+      "drug2": "alcohol",
+      "severity": "moderate",
+      "mechanism": "Alcohol impairs hepatic lactate metabolism and potentiates metformin's effect on gluconeogenesis",
+      "effect": "Increased risk of lactic acidosis, hypoglycemia",
+      "management": "Counsel patient to avoid excessive alcohol. Binge drinking is particularly dangerous.",
+      "evidence": "Product labeling; clinical observations"
+    },
+    {
+      "drug1": "spironolactone",
+      "drug2": "ace inhibitor",
+      "severity": "moderate",
+      "mechanism": "Both increase potassium retention through different mechanisms",
+      "effect": "Hyperkalemia, risk of cardiac arrhythmia",
+      "management": "Monitor potassium and renal function frequently, especially in elderly or CKD patients.",
+      "evidence": "RALES trial; clinical practice guidelines"
+    },
+    {
+      "drug1": "quinolone",
+      "drug2": "antacid",
+      "severity": "moderate",
+      "mechanism": "Polyvalent cations (Mg2+, Al3+, Ca2+) chelate quinolones in GI tract, reducing absorption",
+      "effect": "Significantly reduced quinolone bioavailability, potential treatment failure",
+      "management": "Administer quinolone at least 2 hours before or 6 hours after antacids.",
+      "evidence": "Pharmacokinetic studies; product labeling"
+    },
+    {
+      "drug1": "statin",
+      "drug2": "cyclosporine",
+      "severity": "major",
+      "mechanism": "Cyclosporine inhibits OATP1B1 transporter and CYP3A4, raising statin levels dramatically",
+      "effect": "Severe myopathy and rhabdomyolysis",
+      "management": "Avoid most statins with cyclosporine. Pravastatin at low dose may be used with careful monitoring.",
+      "evidence": "FDA guidance; transplant medicine literature"
+    },
+    {
+      "drug1": "warfarin",
+      "drug2": "amiodarone",
+      "severity": "major",
+      "mechanism": "Amiodarone inhibits CYP2C9 (major warfarin metabolizing enzyme) and CYP3A4",
+      "effect": "Marked INR elevation, high bleeding risk; effect can persist weeks after amiodarone stopped",
+      "management": "Reduce warfarin dose by 30–50% when starting amiodarone. Monitor INR weekly initially.",
+      "evidence": "FDA Drug Safety Communication; multiple pharmacokinetic studies"
+    }
+  ],
+  "drugClasses": {
+    "ssri": ["sertraline", "fluoxetine", "paroxetine", "escitalopram", "citalopram", "fluvoxamine"],
+    "maoi": ["phenelzine", "tranylcypromine", "selegiline", "isocarboxazid", "rasagiline"],
+    "nsaids": ["ibuprofen", "naproxen", "diclofenac", "indomethacin", "celecoxib", "meloxicam", "ketorolac"],
+    "ace inhibitor": ["lisinopril", "enalapril", "ramipril", "benazepril", "captopril", "perindopril", "quinapril"],
+    "arb": ["losartan", "valsartan", "olmesartan", "irbesartan", "candesartan", "telmisartan"],
+    "nitrate": ["nitroglycerin", "isosorbide mononitrate", "isosorbide dinitrate", "nitroprusside"],
+    "statin": ["simvastatin", "atorvastatin", "rosuvastatin", "pravastatin", "lovastatin", "fluvastatin"],
+    "quinolone": ["ciprofloxacin", "levofloxacin", "moxifloxacin", "ofloxacin", "norfloxacin"]
+  }
+}

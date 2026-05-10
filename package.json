@@ -1,0 +1,30 @@
+{
+  "name": "medsentinel-mcp-server",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "MedSentinel: Medication Safety AI — SHARP-on-MCP server for adverse drug event detection",
+  "main": "index.ts",
+  "scripts": {
+    "start": "npx tsx src/index.ts",
+    "dev": "npx tsx --watch src/index.ts",
+    "build": "npx tsc",
+    "start:built": "node dist/index.js"
+  },
+  "author": "MedSentinel",
+  "license": "ISC",
+  "devDependencies": {},
+  "dependencies": {
+    "@google/generative-ai": "^0.24.0",
+    "@modelcontextprotocol/sdk": "^1.25.1",
+    "@smile-cdr/fhirts": "^2.3.0",
+    "axios": "^1.9.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "zod": "^3.24.2",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.2",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "@types/node": "^20.0.0"
+  }
+}
